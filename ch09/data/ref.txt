@@ -1,0 +1,3 @@
+https://github.com/opencv/opencv_extra/tree/5.x/testdata/stitching
+
+The images are resized to 1800x1200 from 3888x2592. 
