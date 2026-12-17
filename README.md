@@ -38,9 +38,9 @@
 
 ## 구매처
 
-* [[교보문고]](https://product.kyobobook.co.kr/detail/S000222250037){:target="_blank"}
-* [[YES24]](https://www.yes24.com/product/goods/206129001){:target="_blank"}
-* [[알라딘]](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409928555){:target="_blank"}
+* [교보문고](https://product.kyobobook.co.kr/detail/S000222250037)
+* [YES24](https://www.yes24.com/product/goods/206129001)
+* [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409928555)
 
 ## 정오표
 
