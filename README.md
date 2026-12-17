@@ -1,7 +1,6 @@
 # 『OpenCV 5: 컴퓨터 비전 원리와 응용 with 파이썬』
 
-> 이미지 처리의 기초 원리부터 실전 딥러닝 응용까지<br>
-> OpenCV 5로 완성하는 컴퓨터 비전의 모든 것!
+![cover](/docs/cover.jpg)
 
 ## 목차
 
@@ -20,7 +19,10 @@
 
 ## 예제 코드 실행 방법
 
-이 책의 예제 프로그램은 Python 3.13.14와 OpenCV 5.0을 기준으로 작성되었습니다. 파이썬 실행 환경으로는 VS Code를 추천합니다.
+이 책의 예제 프로그램은 Python 3.13.14와 OpenCV 5.0을 기준으로 작성되었고, 파이썬 실행 환경으로는 VS Code를 사용합니다.
+
+* Python 3.13.14 설치
+  * https://www.python.org/downloads/release/python-31314/
 
 * OpenCV 5.0 설치
     ```bash
@@ -30,12 +32,15 @@
     # OpenCV 5.0 설치
     > pip install opencv-python==5.0.0.93
     ```
+* VS Code 설치
+  * https://code.visualstudio.com/
+
 
 ## 구매처
 
-* YES24
-* 교보문고
-* 알라딘
+* [[교보문고]](https://product.kyobobook.co.kr/detail/S000222250037){:target="_blank"}
+* [[YES24]](https://www.yes24.com/product/goods/206129001){:target="_blank"}
+* [[알라딘]](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409928555){:target="_blank"}
 
 ## 정오표
 
